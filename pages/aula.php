@@ -219,5 +219,11 @@ $urlVideo = obterurlembedyt($aula["video_url"]);
     statusLeitura.textContent = "Lendo o conteúdo da aula.";
   });
     </script>
+
+     <footer>
+        <p>
+            Créditos do vídeo ao canal <a href="https://www.youtube.com/@TiagoAguiar" target="_blank" rel="noopener noreferrer">Tiago Aguiar</a>
+        </p>
+    </footer>
 </body>
 </html>

@@ -932,4 +932,4 @@ No exercício, leia cinco números, depois leia um valor procurado e conte quant
     20,
     20
 );
-update aulas set video_url='https://youtu.be/fVHKhtV5-vE'; 
+update aulas set video_url='www.youtube.com/watch?v=QO5ItC3KqJg&list=PLJ0AcghBBWSi6nK2CUkw9ngvwWB1gE8mL&index=5'; 
